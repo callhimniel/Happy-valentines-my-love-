@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tales of Two Love Birds 🕊️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+  <div class="phone-frame" style="background: radial-gradient(circle at top, #2b002b, #000); color: #ffd6f6;">
+
+    <!-- Characters -->
+    <div class="characters">
+      <img src="bird1.png" class="character">
+      <img src="bird2.png" class="character right">
+    </div>
+
+    <!-- Page Title -->
+    <h2>Tales of Two Love Birds 🕊️</h2>
+
+    <!-- Notebook Card -->
+    <div class="note-stack">
+      <p>
+        Once upon a time, two souls crossed paths without knowing they were standing at the edge of forever.</p>
+        <p>
+        He didn’t look at her and think this is it.
+        She didn’t see him and imagine love.</p>
+        <p>
+        They were strangers pretending not to notice fate clearing its throat between them.
+        He told himself she was just a friend.
+        She told herself she wasn’t looking for anyone.
+        Both of them were lying ,softly, carefully, the way people lie when the truth feels too powerful to hold.
+        They circled each other in missed moments and half-conversations. In glances held a second too long. In silences that said more than words ever could. Love didn’t rush them ,it waited. Patient. Knowing.
+        He fought it.
+        He denied it.
+        He pretended his heart wasn’t already kneeling.
+        She felt it too,quietly at first. A warmth she tried to ignore. A happiness she didn’t want to name. She told herself it was nothing, that she had things to protect, walls to keep standing. But love has never respected walls.
+        And so the love birds stumbled ,through fear, through misunderstandings, through moments where the heart froze and the chest ached in ways that felt almost unbearable. They almost lost each other before they ever truly began.
+        But love, when it is real, does not leave easily.
+        Every time he tried to walk away, his heart turned back.
+        Every time she tried to let go, her soul held on tighter.
+        They learned each other slowly. Carefully. Like something precious that could shatter if held too roughly. And in that learning, they realized something terrifying and beautiful:
+        They were no longer choosing love.
+        Love had already chosen them.
+        She became his gold,rare, priceless, impossible to abandon.
+        He became her safety,unexpected, steady, undeniable.
+        And now, here they stand,not perfect, not untouched by storms,but certain. Certain that some connections are written long before
+       they are understood. Certain that some people are not accidents, but answers.</p>
+        <p>This is not a story of love that was easy.
+        It is a story of love that was worth it.
+        Two love birds.
+        Once afraid.
+        Now choosing each other,again and again.
+        Forever doesn't sound too wrong🕊️❤️
+      </p>
+
+      <p>
+        Because some hearts, once connected,  
+        never really let go.
+      </p>
+      <span class="heart-stamp heart-soft">💗</span>
+    </div>
+
+    <!-- Back Button -->
+    <a class="btn" href="menu.html">Back 💗</a>
+
+    <!-- Sparkles -->
+    <script>
+      document.addEventListener("mousemove", function(e) {
+        const sparkle = document.createElement("div");
+        sparkle.className = "sparkle";
+        sparkle.style.left = e.clientX + "px";
+        sparkle.style.top = e.clientY + "px";
+        document.body.appendChild(sparkle);
+        setTimeout(() => { sparkle.remove(); }, 800);
+      });
+    </script>
+
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+      <source src="love.mp3" type="audio/mpeg">
+    </audio>
+    <script>
+      const music = document.getElementById("bg-music");
+      const savedTime = localStorage.getItem("musicTime");
+      if (savedTime) music.currentTime = savedTime;
+      music.play().catch(() => {});
+      window.addEventListener("beforeunload", () => {
+        localStorage.setItem("musicTime", music.currentTime);
+      });
+    </script>
+
+  </div>
+</body>
+</html>

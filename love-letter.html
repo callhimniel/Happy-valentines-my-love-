@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To My Love 💌</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head><audio id="bg-music" loop>
+    <source src="love.mp3" type="audio/mpeg">
+  </audio>
+  
+<body class="center">
+  <div class="phone-frame">
+    <audio id="bg-music" loop>
+        <source src="love.mp3" type="audio/mpeg">
+      </audio>
+      
+      
+<h2>To My Love 💖</h2>
+<div class="note-stack tilt-left">
+<p>
+I hope this finds you smiling,  
+because your smile is one of my favorite things in this world.
+</p>
+
+<p>
+  My Love,
+  I didn’t fall for you the way people describe love.
+  There was no single moment, no sudden realization.
+  Instead, you arrived quietly… and stayed.
+  You were never part of the plan. I told myself that from the beginning. I convinced my mind that you were just someone I’d know in passing, someone I’d smile at and forget. But my heart didn’t listen. It watched you. Learned you. Chose you long before I was brave enough to admit it.
+  Loving you felt like losing control in the most beautiful way. I tried to fight it, tried to reason with myself, tried to pretend I was unfazed but every attempt failed. You became the thought that followed me into sleep and the feeling that woke me up. You became the calm in my chaos. 
+  There were moments I was scared. Scared of wanting you too much. Scared of loving you too deeply. Scared that my heart was already yours while my lips still struggled to say it. But even in fear, my heart never wavered. It always ran back to you.
+  You have a way of freezing my heart and setting it on fire all at once. A way of making me feel seen without saying a word. A way of turning ordinary moments into memories I want to hold forever.
+  I don’t know how to love halfway. When I love, I give everything. And loving you has taught me that some people aren’t meant to be temporary,they are meant to be chosen, again and again, through every storm.
+  You are my miracle I wasn’t searching for.
+  My gold I found by accident and refuse to let go of.
+  My home, even when the world feels uncertain.
+  If love is a journey, then let my steps always lead to you. 
+  If life tests us, let me be the one who never leaves. I am yours,fully, fiercely, and without regret.
+  And I’m not going anywhere. ❤️
+</p>
+
+<p>
+Thank you for being you,  
+for loving me the way you do,  
+and for choosing me.
+</p>
+
+<p class="hidden">
+If you're reading this…  
+I'm already thinking about you.
+</p>
+<span class="heart-stamp heart-soft">💗</span>
+</div>
+<a class="btn" href="menu.html">Back 💕</a>
+<script>
+    document.addEventListener("mousemove", function(e) {
+      const sparkle = document.createElement("div");
+      sparkle.className = "sparkle";
+      sparkle.style.left = e.clientX + "px";
+      sparkle.style.top = e.clientY + "px";
+  
+      document.body.appendChild(sparkle);
+  
+      setTimeout(() => {
+        sparkle.remove();
+      }, 800);
+    });
+  </script>
+  <script>
+    const music = document.getElementById("bg-music");
+  
+    function playMusic() {
+      music.play();
+    }
+  
+    // Resume music smoothly
+    const savedTime = localStorage.getItem("musicTime");
+    if (savedTime) {
+      music.currentTime = savedTime;
+    }
+  
+    music.play().catch(() => {});
+  
+    window.addEventListener("beforeunload", () => {
+      localStorage.setItem("musicTime", music.currentTime);
+    });
+  </script>
+  </div>
+  
+</body>
+</html>
+
+  

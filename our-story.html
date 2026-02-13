@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Did We Get Here? ✨</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head> <audio id="bg-music" loop>
+    <source src="love.mp3" type="audio/mpeg">
+  </audio>
+  
+<body class="center">
+  <div class="phone-frame">
+    <audio id="bg-music" loop>
+        <source src="love.mp3" type="audio/mpeg">
+      </audio>
+      
+      
+<h2>How Did We Get Here? ✨</h2>
+<div class="note-stack tilt-right">
+<p>
+  August 3 — The Day We Began Again</p>
+  <p>
+  Our story didn’t start on a single day.
+  It unfolded.
+  It began with conversations in December 2023,slow, unexpected, innocent moments that quietly stitched our hearts together before either of us realized what was happening. We didn’t call it love then, but it was already learning our names.
+  By April 26, 2025, I asked you to be mine.
+  Not because everything was perfect  but because loving you already felt natural. Real. Undeniable.
+  August 3 is not when I met you.
+  It is not when I first loved you.
+  It is when I chose you again, with clarity, humility, and a heart that understood the weight of that choice.
+  On August 3, love stopped being fragile and became intentional.
+  So this date is sacred to me.
+  December 2023 will always be our quiet beginning.
+  April 26 will always be when I first called you mine.
+  But August 3… August 3 is when I returned, not to start something new, but to rebuild something real.
+ <p> Happy Valentine's to the love that survived confusion, distance, and fear and still chose to stay.
+  I choose you.
+  Still.
+  Always. ❤️
+ </p>
+<span class="heart-stamp heart-soft">💗</span>
+</div>
+<a class="btn" href="menu.html">Back 💕</a>
+<script>
+    document.addEventListener("mousemove", function(e) {
+      const sparkle = document.createElement("div");
+      sparkle.className = "sparkle";
+      sparkle.style.left = e.clientX + "px";
+      sparkle.style.top = e.clientY + "px";
+  
+      document.body.appendChild(sparkle);
+  
+      setTimeout(() => {
+        sparkle.remove();
+      }, 800);
+    });
+  </script>
+  <script>
+    const music = document.getElementById("bg-music");
+  
+    function playMusic() {
+      music.play();
+    }
+  
+    // Resume music smoothly
+    const savedTime = localStorage.getItem("musicTime");
+    if (savedTime) {
+      music.currentTime = savedTime;
+    }
+  
+    music.play().catch(() => {});
+  
+    window.addEventListener("beforeunload", () => {
+      localStorage.setItem("musicTime", music.currentTime);
+    });
+  </script>
+  
+  </div>
+</body>
+</html>
+
